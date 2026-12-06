@@ -1,2 +1,2 @@
-# 1234
+# 2023136094 최주현
 This is an auto push repository for Baekjoon Online Judge created with [BaekjoonHub](https://github.com/BaekjoonHub/BaekjoonHub).
